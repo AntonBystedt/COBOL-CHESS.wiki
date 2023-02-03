@@ -18,6 +18,7 @@ WELCOME TO THE COBOL-CHESS WIKI!
 
 ```
 
-* [RULES](https://github.com/AntonBystedt/COBOL-CHESS/wiki/RULES)
+* [RULES](https://github.com/AntonBystedt/COBOL-CHESS/wiki/RULES)  
+* [GAMEPLAY](https://github.com/AntonBystedt/COBOL-CHESS/wiki/GAMEPLAY)
 
 * [FLOWCHART](https://github.com/AntonBystedt/COBOL-CHESS/wiki/FLOWCHART)
