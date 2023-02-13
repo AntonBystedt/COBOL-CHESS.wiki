@@ -22,3 +22,5 @@ WELCOME TO THE COBOL-CHESS WIKI!
 * [GAMEPLAY](https://github.com/AntonBystedt/COBOL-CHESS/wiki/GAMEPLAY)
 
 * [FLOWCHART](https://github.com/AntonBystedt/COBOL-CHESS/wiki/FLOWCHART)
+   
+* [THE CODE](https://github.com/AntonBystedt/COBOL-CHESS/wiki/THE-CODE)
