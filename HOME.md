@@ -24,3 +24,5 @@ WELCOME TO THE COBOL-CHESS WIKI!
 * [FLOWCHART](https://github.com/AntonBystedt/COBOL-CHESS/wiki/FLOWCHART)
    
 * [THE CODE](https://github.com/AntonBystedt/COBOL-CHESS/wiki/THE-CODE)
+   
+* [FINAL THOUGHTS AND IMPROVEMENTS](https://github.com/AntonBystedt/COBOL-CHESS/wiki/FINAL-THOUGHTS-IMPROVEMENTS)
