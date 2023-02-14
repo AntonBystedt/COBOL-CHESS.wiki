@@ -162,11 +162,11 @@ SEE THE EXAMPLE BELOW
    
 THE KING IS IN THE POSITION 2, 2 AND THE PLAYER WANTS TO MOVE THE KING TO POSITION 1, 1; THIS MAKES THE MOVE D-L-U (DIAGONAL-LEFT-UP).
    
-*<p align=center> (W-X-VAR(U-COUNTER) - INPUT-X-VARIABLE-N) = (W-Y-POS(U-COUNTER) - INPUT-Y-VARIABLE) </p>
+<p align=center> (W-X-VAR(U-COUNTER) - INPUT-X-VARIABLE-N) = (W-Y-POS(U-COUNTER) - INPUT-Y-VARIABLE) </p>
 
-*<p align=center>AND</p>*
+<p align=center>AND</p>
 
-*<p align=center>(W-X-VAR(U-COUNTER) - INPUT-X-VARIABLE-N) $\geq$ 0)</p>*
+<p align=center>(W-X-VAR(U-COUNTER) - INPUT-X-VARIABLE-N) $\geq$ 0)</p>
    
 WHEN WE INSERT THE ACTUAL VALUES, WE GET:
   
@@ -180,11 +180,11 @@ HOWEVER, IF THE PLAYER WANTED TO MOVE THE KING FROM 2, 2 TO 3, 1; D-R-U AS IN TH
    
 THE CODE IS THEN CHANGED TO:
    
-*<p align=center> (INPUT-X-VARIABLE-N - W-X-VAR(U-COUNTER)) = (W-Y-POS(U-COUNTER) - INPUT-Y-VARIABLE) </p>*
+<p align=center> (INPUT-X-VARIABLE-N - W-X-VAR(U-COUNTER)) = (W-Y-POS(U-COUNTER) - INPUT-Y-VARIABLE) </p>
    
-*<p align=center> AND </p>*
+<p align=center> AND </p>
     
-*<p align=center> _(W-X-VAR(U-COUNTER) - INPUT-X-VARIABLE-N) $\geq$ 0)  TO  (INPUT-X-VARIABLE-N) - W-X-VAR(U-COUNTER) $\geq$ 0)_ </p>*
+<p align=center> (W-X-VAR(U-COUNTER) - INPUT-X-VARIABLE-N) $\geq$ 0)  TO  (INPUT-X-VARIABLE-N) - W-X-VAR(U-COUNTER) $\geq$ 0) </p>
    
 ONCE AGAIN, WHEN WE INSERT THE VALUES, WE GET:
    
