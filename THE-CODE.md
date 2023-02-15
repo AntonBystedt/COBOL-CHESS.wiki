@@ -268,7 +268,7 @@ AFTER THIS, THE CODE REPEATS AND CHECKS ALL PIECES TO SEE IF THERE IS ANY PIECE 
    
 FINALLY, THE CODE ENDS LIKE THIS:
    
-![image](https://user-images.githubusercontent.com/123937877/219061736-5601acc0-27cb-433e-9999-943c1d3f6acb.png)
+![image](https://user-images.githubusercontent.com/123937877/219066307-3b0a2b82-3f5c-48ab-aa41-b1e4052490ad.png)
    
 
 
